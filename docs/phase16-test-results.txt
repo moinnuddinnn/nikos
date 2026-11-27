@@ -1,0 +1,16 @@
+Host regression and compiler tests (engine is a substitute, not actual MicroPython)
+PASS: freestanding arena alignment, exhaustion/reset, string helpers and integer overflow
+PASS: freestanding memory primitives, bounds and overlap
+PASS: editor/FS/Python worker IPC, reboot, error and output cap (test engine substitute)
+PASS: editor multiline input, cursor editing, save/discard, full-size text, copy/move, reboot
+PASS: filesystem/terminal IPC, disk commits, reboot restoration, and CRC fallback
+PASS: legacy CRC fallback, non-destructive migration, binary import, limits
+PASS: v2 generation-14 migration, original preserved, 10000-byte editable source import
+PASS: host migration/import disk readable by production C filesystem
+PASS: VirtIO feature init, DMA physical addresses, descriptor chains, read/write IRQ completions
+PASS: shell->filesystem loader->manager->isolated VM IPC plus preconfigured C apps
+PASS: bounded isolated script interpreter and request sequencing
+PASS: ELF64/AArch64 legacy, C, private data, and DEC/HEX ABI validation
+PASS: queued DEC/HEX ABI survives coalesced notifications, wraps, rejects overflow
+PASS: trusted ELF structure, canonical Base64, CRC, worker validation
+PASS: Clang generated accepted v0.9, v1.0 and v1.1 AArch64 code

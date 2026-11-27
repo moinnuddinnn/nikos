@@ -1,0 +1,6 @@
+build/
+disk.img
+*.o
+*.elf
+
+third_party/

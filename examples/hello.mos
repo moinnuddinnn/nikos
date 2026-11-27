@@ -1,0 +1,4 @@
+print Hello from Micro Edit!
+add 20 22
+count 5
+end

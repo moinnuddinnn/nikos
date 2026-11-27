@@ -1,0 +1,12 @@
+PASS: filesystem/terminal IPC, disk commits, reboot restoration, and CRC fallback
+PASS: legacy CRC fallback, non-destructive migration, binary import, limits
+PASS: host migration/import disk readable by production C filesystem
+PASS: VirtIO feature init, DMA physical addresses, descriptor chains, read/write IRQ completions
+PASS: shell->filesystem loader->manager->isolated VM IPC plus preconfigured C apps
+PASS: bounded isolated script interpreter and request sequencing
+PASS: ELF64/AArch64 legacy, C, private data, and DEC/HEX ABI validation
+PASS: queued DEC/HEX ABI survives coalesced notifications, wraps, rejects overflow
+PASS: trusted ELF structure, canonical Base64, CRC, worker validation
+PASS: Clang generated accepted v0.9, v1.0 and v1.1 AArch64 code
+
+All 13 C source files compiled with Clang --target=aarch64-none-elf using test headers. Full SDK/QEMU not tested.
